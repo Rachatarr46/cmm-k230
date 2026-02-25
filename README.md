@@ -12,14 +12,7 @@
 
 This project is a collaboration between:
 - **Chiagmai Maker** - Board designer and creator
-- **วิทยาลัยเทคนิคลำพูน (Lamphun Technical College)** - Training workshop partner
 
-### Special Thanks
-- All contributors at Chiagmai Maker for developing this innovative AI development board
-- Lamphun Technical College for supporting AI Robot Car training workshops
-- The open-source community for tools and resources
-
----
 
 ## 📋 Overview
 
